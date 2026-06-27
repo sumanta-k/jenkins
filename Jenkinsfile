@@ -1,12 +1,12 @@
 pipeline {
-  agent {
-    docker { image 'node:16-alpine' }
-  }
-  stages {
-    stage('Test') {
-      steps {
-        sh 'node --version'
-      }
+    agent any
+
+    stages {
+        stage('Test') {
+            steps {
+                sh 'hostname'
+                sh 'whoami'
+            }
+        }
     }
-  }
 }
